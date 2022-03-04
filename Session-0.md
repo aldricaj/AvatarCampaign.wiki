@@ -2,6 +2,9 @@
 
 ## For Everyone
 
+1. No secrets between party members
+
+
 ## For The GM
 
 ## For the Players
